@@ -1,0 +1,24 @@
+ body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f3de81;
+    }
+    #display {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 8px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    #startBtn { background-color: #28a745; color: white; }
+    #stopBtn  { background-color: #e7182c; color: white; }
+    #resetBtn { background-color: #007bff; color: white; }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
